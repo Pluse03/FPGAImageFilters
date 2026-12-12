@@ -1,0 +1,25 @@
+# Quartus build output
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+
+# Simulation output
+sim/tb_blur
+sim/tb_top
+sim/*.vcd
+sim/out_mode*
+sim/screen_mode*
+
+# Python
+__pycache__/
+
+# macOS
+.DS_Store

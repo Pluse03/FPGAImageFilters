@@ -1,0 +1,6 @@
+QUARTUS_VERSION = "23.1"
+DATE = "09:00:00  December 02, 2026"
+
+# Revisions
+
+PROJECT_REVISION = "gaussian_blur_vga"
